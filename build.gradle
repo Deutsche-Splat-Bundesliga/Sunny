@@ -41,7 +41,7 @@ dependencies {
     implementation 'me.xdrop:fuzzywuzzy:1.4.0'
     implementation 'com.vdurmont:emoji-java:5.1.1'
     implementation 'com.github.ben-manes.caffeine:caffeine:3.2.3'
-    implementation 'org.json:json:20250517'
+    implementation 'org.json:json:20260719'
 
     // Challonge
     implementation 'com.github.Inkception.challonge-java:core:a18af41a4b'
